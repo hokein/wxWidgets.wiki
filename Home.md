@@ -1,6 +1,7 @@
 This guide will get you up and running with your own git-svn clone of the wxWidgets Subversion repository in about 3 minutes flat instead of the typical 20 hours it takes to clone on your own.
 
-A copy of the authors.txt file mentioned below can be downloaded from here: http://wx.ibaku.net/authors.txt
+A copy of the authors.txt file mentioned below can be downloaded from here:
+https://github.com/downloads/wxWidgets/wxWidgets/authors.txt
 
 ````bash
 # Clone locally - make sure the refs/remotes/ space matches the server
