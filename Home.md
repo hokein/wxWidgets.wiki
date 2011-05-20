@@ -17,7 +17,7 @@ git config --remove-section remote.origin
 # Create a local branch from one of the branches just fetched (create other branches in the same way)
 git checkout -b master trunk
 
-# Initialize 'git svn' locally (be sure to use the same URL and -T/-b/-t options as were used on server)
+# Initialize 'git svn' locally (the URL and -T/-b/-t options should not be changed here)
 git svn init https://svn.wxwidgets.org/svn/wx -T wxWidgets/trunk -b wxWidgets/branches -t wxWidgets/tags
 
 # Configure the authors.txt file for matching commit users in all future commits retrieved with 'git svn rebase'.
