@@ -22,6 +22,7 @@ git checkout -b master trunk
 git svn init https://svn.wxwidgets.org/svn/wx -T wxWidgets/trunk -b wxWidgets/branches -t wxWidgets/tags
 
 # Configure the authors.txt file for matching commit users in all future commits retrieved with 'git svn rebase'.
+# You will likely want to stick the authors.txt file somewhere other than inside the repo here.
 git config svn.authorsfile authors.txt
 
 # Pull the latest changes from Subversion (won't be needed right away)
