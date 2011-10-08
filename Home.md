@@ -28,3 +28,5 @@ git config svn.authorsfile authors.txt
 # Pull the latest changes from Subversion (won't be needed right away)
 git svn rebase
 ````
+
+Alternatively, if your interest is in using this git repository together with direct access to SVN, [follow these instructions ](Using-with-SVN).
