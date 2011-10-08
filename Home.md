@@ -29,4 +29,4 @@ git config svn.authorsfile authors.txt
 git svn rebase
 ````
 
-Alternatively, if your interest is in using this git repository together with direct access to SVN, [follow these instructions ](Using-with-SVN).
+Alternatively, if your interest is in using this git repository together with direct access to SVN, follow the instructions from [[Using with SVN]].
