@@ -65,3 +65,10 @@ To update your repository, just run `git fetch`, followed by `git svn rebase`. A
     First, rewinding head to replay your work on top of it...
     Fast-forwarded master to refs/remotes/origin/trunk.
     $
+
+A simple way to ensure this is to get into the habit of using aliases that do the right thing. Define them as follows:
+
+    $ git config alias.spull '!git fetch && git svn rebase --local'
+    $ git config alias.spush '!git fetch && git svn dcommit'
+
+You can now use them to safely update and commit your tree: git spull to get the latest changes, git spush to commit your local revisions.
