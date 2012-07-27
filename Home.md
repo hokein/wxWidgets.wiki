@@ -47,6 +47,6 @@ If you do not configure the authors file, you will need to remember to reset the
 
 For every branch you checkout, including the master branch you checked out when you cloned, git will need to update the SVN metadata it stores for working with SVN. This takes very little time to do, and can be triggered simply by running:
 
-    git svn info
+    git svn fetch
 
 This should also happen automatically when you run `git svn dcommit` as well, but it's nice to get it out of the way first to make sure you have everything configured correctly.
