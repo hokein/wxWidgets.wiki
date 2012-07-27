@@ -16,7 +16,7 @@ Make your local changes and commit them just like you would on any other git clo
 
 When you want to contribute those changes back to wxWidgets, please note that since this is a mirror, we will not accept any GitHub pull requests to this repository. You will need to create a patch and submit it to the [wxWidgets Issue Tracker](http://trac.wxwidgets.org/newticket).
 
-Since `git diff` creates patches slightly different from the typical SVN workflow, you should use `--no-prefix` with `git diff` every time. To configure your clone to do this by default so you don't need to remember to use this every time:
+Since `git diff` creates patches slightly different from the typical SVN workflow, you should use `--no-prefix` with `git diff` every time you create a patch. To configure your clone to do this by default so you don't need to remember to use this every time:
 
     git config diff.noprefix true
 
