@@ -41,7 +41,7 @@ https://github.com/downloads/wxWidgets/wxWidgets/authors.txt
 
 Stick the authors file somewhere out of the way (either in the .git folder, or somewhere else outside of the repository), and tell your clone where to find it like so:
 
-    git config svn.authorsfile /home/bpetty/.wxwidgets/authors.txt
+    git config svn.authorsfile ~/.wxwidgets/authors.txt
 
 If you do not configure the authors file, you will need to remember to reset the branches you have made commits on to the head of the corresponding branches in the mirror when it updates with your commits.
 
