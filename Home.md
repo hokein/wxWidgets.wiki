@@ -22,9 +22,9 @@ Since `git diff` creates patches slightly different from the typical SVN workflo
 
 Now you can create a patch. Remember to specify the original official branch you branched from so only your new work is included in the patch:
 
-    git diff master > my_custom_work.patch
+    git diff master... > my_custom_work.patch
 
-Now you have a patch ready to be submitted to the issue tracker, it's that simple.
+Using the `...` revision range shorthand will automatically only include your local changes from the common ancestor commit in case the official branch contains newer commits that your local branch doesn't. Now you have a patch ready to be submitted to the issue tracker, it's that simple.
 
 ## wxWidgets Core Developers
 
