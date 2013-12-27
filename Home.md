@@ -36,6 +36,8 @@ First follow the instructions above for cloning the wxWidgets GitHub mirror. Onc
     git config svn-remote.svn.fetch wxWidgets/trunk:refs/remotes/origin/master
     git config svn-remote.svn.branches wxWidgets/branches/*:refs/remotes/origin/*
 
+NOTE: If the name of the remote that you use for the master wxWidgets repository is is not "origin" (for example, I use "upstream" for the name of this remote repository in my local repo) then substitute that name in the configuration commands above.
+
 Optionally, so that your commits (with `git svn dcommit`) do not diverge from the upstream mirror, you might want to configure the SVN authors file for your local clone so commit authors (specifically you) are translated exactly the same way the mirror does into name/email pairs. A copy of the authors file used for the mirror can be downloaded from here:
 https://github.com/downloads/wxWidgets/wxWidgets/authors.txt
 
