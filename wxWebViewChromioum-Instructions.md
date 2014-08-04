@@ -24,8 +24,7 @@ For more details, you can refer to [wxWebViewChromium's wiki](https://github.com
 ## Building Instructions 
 
 wxWebViewChromium supports Windows/Linux/Mac OS X platforms.
-For developers who want to use webviewChromium feature, they need to link to webviewchromium library on Windows/Linux platforms(
-On Mac OS X, they need to do more, see below section).
+For developers who want to use webviewChromium feature, they need to link to webviewchromium library on Windows/Linux platforms(On Mac OS X, they need to do more, see below section).
 
 ###Common Steps
 
@@ -52,7 +51,7 @@ By default, wxWebviewChromium feature is disabled in makefile build, you should 
 
 2. Run `./autogen.sh` under `<wxWidgets_src>`.
 
-3. Run `./configure --enable-webview --enable-webviewchromium` and `make` commands.
+3. Run `./configure --enable-webviewchromium` and `make` commands.
 
 4. Copy CEF3 related resources as above step5 in windows Platform.
 
