@@ -55,9 +55,6 @@ By default, wxWebviewChromium feature is disabled in makefile build, you should 
 
 4. Copy CEF3 related resources as above step5 in windows Platform.
 
-5. Add `libcef.so` directory path to `LD_LIBRARY_PATH`(`export LD_LIBRARY_PATH=<libcef_directory>`),
-otherwise webview_chromium will not find `libcef.so`.
-
 
 ###Mac OS X Platform
 
