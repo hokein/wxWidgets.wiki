@@ -2,8 +2,8 @@
 
 ## Work Summary 
 
-This summer, I worked with mentor Steven@ on "Integrating and extending wxWebViewChromium backend" project in wxWidgets.
-My work mainly foucsed on wxWebviewChromium development for wxWebView on three desktop platforms(Windows/Linux/Mac OS X).
+This summer, I worked with my mentor Steven@ on "Integrating and extending wxWebViewChromium backend" project in wxWidgets.
+My work mainly foucsed on wxWebviewChromium development on three desktop platforms(Windows/Linux/Mac OS X).
 
 Below is my work brief:
 
@@ -17,7 +17,7 @@ Below is my work brief:
 
 ##wxWebviewChromium Description
 
-wxWebviewChromium is a new wxWebview using Chromium Embedded Frameworks 3 as backend.
+wxWebviewChromium is a new wxWebView using Chromium Embedded Frameworks 3 as backend.
 
 Like other backend wxWebview(Trident, WebKit), wxWebviewChromium keeps the same API of wxWebview, so that developer can use it without much CEF3 knowledge.
 It insulates wx-developers from underlying CEF3 architecture and APIs by offering wxWebView API. Most wxWebView features are suppported,
