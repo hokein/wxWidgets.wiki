@@ -28,8 +28,7 @@ wxWebViewChromium is available on three desktop platforms(Windows/Linux/Mac OS X
 CEF3 is a library of Google Chromium project on content API layer, which allows developers embbed Chromium-based browser in their applications.
 Integrating with CEF3, wxWebViewChromium takes advantage of the high performance and HTML5 features and technologies available in Google Chrome web browser.
 
-In addition, a wxWebViewChromium sample is provided in `wx_root/sample/webview_chromium` for showing usage. wxWebViewChromium building instructions and  
-usage and complete API documention are available at [here](http://hokein.github.io/wxWidgets/classwx_web_view_chromium.html).
+In addition, a wxWebViewChromium sample is provided in `wx_root/sample/webview_chromium` for showing usage. wxWebViewChromium building instructions and usage and complete API documention are available at [here](http://hokein.github.io/wxWidgets/classwx_web_view_chromium.html).
 
 Below is a screenshot:
 
@@ -37,8 +36,7 @@ Below is a screenshot:
 
 ## HTML5 Features Test 
 
-wxWebview uses system default backend on Win/OS X, which is the same as system default web browser(Windows: IE, OS X: Safari).
-while useing libwebkitgtk as a backend on Linux.  Below is HTML5 features scores from (html5test.com) between different backends:
+wxWebview uses system default backend on Win/OS X, which is the same as system default web browser(Windows: IE, OS X: Safari), while useing libwebkitgtk as a backend on Linux.  Below is HTML5 features scores from (html5test.com) between different backends:
 
 Backend version:
 
