@@ -1,4 +1,3 @@
-
 ##Week1
 
 ### Process
@@ -174,7 +173,7 @@ Now on OS X, you can build webview_chromium through xcode or makefile!
 - Recheck whether the makefile building is still available on Linux.
 - Keep on working on adding `--enable-webviwchromium` configure flag.
 
-#Question
+### Question
 
 Now I follow the [doc](https://github.com/wxWidgets/wxWidgets/blob/master/docs/contributing/how-to-add-new-wxUSE_XXX.md
 ) to add the `--enable-webviewchromium` flag to enable webview chromium feature, but have a confusions:
@@ -224,4 +223,3 @@ We only support WebviewChromium feature when developer explicitly specify it(thr
 - Rebased to master branch.
 - Updated the document, see [here](https://github.com/hokein/wxWidgets/blob/SOC2014_WEBVIEW_CHROMIUM/interface/wx/webview_chromium.h)
 - Add link path during compiling, now there is no need to specify libcef.so path to LD_LIBRARY_PATH on Linux.
-
