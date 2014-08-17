@@ -7,7 +7,7 @@ My work mainly foucsed on wxWebviewChromium development on three desktop platfor
 
 Below is my work brief:
 
-* Integrated the [wxWebViewChromium] code into wxWidgets source tree.
+* Integrated the [wxWebViewChromium](https://github.com/wxWidgets/wxWebViewChromium) code into wxWidgets source tree.
 * Upgradeed the wxWebViewChromium CEF version to the newest release version 3.1750.1738
 * Implemented GetPageSource/GetPageText/Print API and added custom handler supports.
 * Resolved some gaps between CEF3 API and wxWebView API.
@@ -19,7 +19,7 @@ Below is my work brief:
 
 wxWebviewChromium is a new wxWebView using Chromium Embedded Frameworks 3 as backend.
 
-Like other backend wxWebview(Trident, WebKit), wxWebviewChromium keeps the same API of wxWebview, so that developer can use it without much CEF3 knowledge.
+Like other backend wxWebview(Trident, WebKit), wxWebviewChromium keeps the same API of wxWebView, so that developer can use it without much CEF3 knowledge.
 It insulates wx-developers from underlying CEF3 architecture and APIs by offering wxWebView API. Most wxWebView features are suppported,
 except some are not supported in CEF3 API(Refer here for more details.)
 
@@ -36,7 +36,7 @@ Below is a screenshot:
 
 ## HTML5 Features Test 
 
-wxWebview uses system default backend on Win/OS X, which is the same as system default web browser(Windows: IE, OS X: Safari), while useing libwebkitgtk as a backend on Linux.  Below is HTML5 features scores from (html5test.com) between different backends:
+wxWebview uses system default backend on Win/OS X, which is the same as system default web browser(Windows: IE, OS X: Safari), while useing libwebkitgtk as a backend on Linux.  Below is HTML5 features scores from [html5test.com](html5test.com) between different backends:
 
 Backend version:
 
@@ -54,10 +54,10 @@ wxWebViewChromium:
 
 ![Image](https://github.com/hokein/wxWidgets/blob/screenshot/html5_scores_wvc.jpg)
 
-Windows 7:
+wxWebView on Windows 7:
 
 ![Image](https://github.com/hokein/wxWidgets/blob/screenshot/html5_scores_windows.jpg)
 
-Mac OS X 10.9.2:
+wxWebView on Mac OS X 10.9.2:
 
 ![Image](https://github.com/hokein/wxWidgets/blob/screenshot/html5_scores_osx.jpg)
