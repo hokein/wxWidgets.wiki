@@ -42,12 +42,12 @@ Backend version:
 
 * Windows 7: Trident version ie10 
 * Mac OS X 10.9.2: Safari version 7.0.3 
-* Ubuntu 12.04: libwebkitgtk ? 
+* Ubuntu 12.04: libwebkitgtk 1.8 
 
 -------------------------------------------------------------
 | Backend  | IE | WebKit(OS X) | WebKit(GTK) | Chromium |
 |----------| --------| ------| -------- | ----------------- |
-| scores   |  329    |  395  |    ?     |        475        |
+| scores   |  329    |  395  |   351    |        475        |
 -------------------------------------------------------------
 
 wxWebViewChromium:
@@ -61,3 +61,8 @@ wxWebView on Windows 7:
 wxWebView on Mac OS X 10.9.2:
 
 ![Image](https://github.com/hokein/wxWidgets/blob/screenshot/html5_scores_osx.jpg)
+
+wxWebView on Linux(Ubuntu12.04 libwebkitgtk1.8)
+
+![Image](https://github.com/hokein/wxWidgets/blob/screenshot/html5_scores_linux.jpg)
+
