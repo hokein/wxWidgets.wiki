@@ -36,7 +36,7 @@ Below is a screenshot:
 
 ## HTML5 Features Test 
 
-wxWebview uses system default backend on Win/OS X, which is the same as system default web browser(Windows: IE, OS X: Safari), while useing libwebkitgtk as a backend on Linux.  Below is HTML5 features scores from [html5test.com](html5test.com) between different backends:
+wxWebview uses system default backend on Win/OS X, which is the same as system default web browser(Windows: IE, OS X: Safari), while useing libwebkitgtk as a backend on Linux.  Below is HTML5 features scores from [html5test.com](https://html5test.com) between different backends:
 
 Backend version:
 
